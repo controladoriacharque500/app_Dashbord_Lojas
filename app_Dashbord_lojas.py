@@ -3,6 +3,7 @@ import pandas as pd
 import plotly.express as px
 from database import PALETA_CORES
 from database import buscar_vendas_reais, buscar_estoque_real
+from datetime import timedelta
 
 # -------------------------------------------------------------
 # FUNÇÃO DE FORMATAÇÃO NO PADRÃO BRASILEIRO (PT-BR)
