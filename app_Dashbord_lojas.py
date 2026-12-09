@@ -73,7 +73,7 @@ if check_password():
     # -------------------------------------------------------------
     @st.cache_data(ttl=300) # Atualiza a cada 5 min ou quando clica no botão
     def load_sales():
-        return buscar_vendas_reais(data_inicio='2026-01-01')
+        return buscar_vendas_reais(data_inicio='2026-12-01')
 
     @st.cache_data(ttl=300)
     def load_inventory():
