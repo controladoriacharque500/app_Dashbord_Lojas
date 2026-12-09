@@ -143,8 +143,9 @@ if check_password():
             if "DATA" in df_filtrado.columns and not df_filtrado["DATA"].isnull().all():
                 #min_date = df_filtrado["DATA"].min().date()
                 data_min_real = df_filtrado["DATA"].min().date()
-                min_date = max(data_min_real, max_date - timedelta(days=30))
                 max_date = df_filtrado["DATA"].max().date()
+                min_date = max(data_min_real, max_date - timedelta(days=30))
+                
 
                 with col2:
                     periodo_sel = st.date_input(
